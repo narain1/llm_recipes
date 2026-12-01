@@ -11,7 +11,7 @@
 #SBATCH -e logs/slurm.%j.err
 
 #SBATCH --mail-type=ALL
-#SBATCH --mail-user=npattab1@asu.edu
+#SBATCH --mail-user=you@example.edu
 
 module load mamba/latest
 source activate torch

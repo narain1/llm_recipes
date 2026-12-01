@@ -9,7 +9,7 @@ import os
 
 os.environ['TRANSFORMERS_CACHE'] = '/scratch/npattab1/hf_cache'
 os.environ['HF_HOME'] = '/scratch/npattab1/hf_cache'
-access_token = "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"
+access_token = os.environ.get("HF_TOKEN")  # read from the environment; never commit tokens
 model_id = "google/gemma-7b-it"
 
 df = pd.read_csv('train.csv')

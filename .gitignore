@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+wandb/
+logs/
+data/
+out/
+*.pth
+*.bin
+*.safetensors
+*.csv
+*.pkl
+temp/
